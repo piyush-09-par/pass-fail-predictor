@@ -14,7 +14,7 @@ Teachers or students could use it to learn how study habits relate to a predicti
 
 Full details, weaknesses and fairness concerns: see [model-report.pdf](model-report.pdf).
 ## Demo Video
-[Live app](https://drive.google.com/file/d/1EohdHTye1deN6RHEH2onZRsYzSf5atEv/view?usp=drivesdk)
+[Demo video of working app](https://drive.google.com/file/d/1EohdHTye1deN6RHEH2onZRsYzSf5atEv/view?usp=drivesdk)
 
 ## Start the app on your own computer
 
