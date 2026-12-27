@@ -13,7 +13,7 @@ Teachers or students could use it to learn how study habits relate to a predicti
 - Test results (80 students the model never saw): accuracy 0.900 (always guessing "pass": 0.775), recall for fail 0.667 (12 of 18 failing students found).
 
 Full details, weaknesses and fairness concerns: see [model-report.pdf](model-report.pdf).
-## Demo
+## Demo Video
 [Live app](https://drive.google.com/file/d/1EohdHTye1deN6RHEH2onZRsYzSf5atEv/view?usp=drivesdk)
 
 ## Start the app on your own computer
